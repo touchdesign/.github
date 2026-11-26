@@ -5,14 +5,14 @@
 **AI-driven digital platforms** — from Rendsburg, Germany.
 
 We consult, design and build AI-native digital products: platforms,
-AI assistants, voice agents and intelligent workflow automation —
-running on scalable cloud infrastructure.
+agentic commerce, AI assistants, voice agents and intelligent workflow
+automation — running on scalable cloud infrastructure.
 
 ### What we do
 - **AI-native products & platforms** — conception, architecture, development
+- **Agentic commerce** — AI shopping agents, conversational search, Symfony & Spryker platforms
 - **AI assistants & voice agents** — customer-facing and internal
 - **Workflow automation** — agentic processes that remove manual busywork
-- **E-commerce search & commerce platforms** — Symfony, Spryker and beyond
 - **Cloud operations** — reliable, scalable, maintainable
 
 ### Get in touch

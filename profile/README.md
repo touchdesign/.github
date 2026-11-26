@@ -10,7 +10,7 @@ automation — running on scalable cloud infrastructure.
 
 ### What we do
 - **AI-native products & platforms** — conception, architecture, development
-- **Agentic commerce** — AI shopping agents, conversational search, Symfony & Spryker platforms
+- **Agentic commerce** — AI shopping agents, conversational search, commerce platforms
 - **AI assistants & voice agents** — customer-facing and internal
 - **Workflow automation** — agentic processes that remove manual busywork
 - **Cloud operations** — reliable, scalable, maintainable

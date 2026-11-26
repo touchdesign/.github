@@ -16,4 +16,4 @@ running on scalable cloud infrastructure.
 - **Cloud operations** — reliable, scalable, maintainable
 
 ### Get in touch
-🌐 [touchdesign.de](https://touchdesign.de) · ✉️ [Contact form](https://touchdesign.de/#contact-title)
+🌐 [touchdesign.de](https://touchdesign.de)

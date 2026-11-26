@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/touchdesign/.github/main/profile/banner.svg" alt="touchdesign — AI-driven digital platforms" width="100%">
 
-# touchdesign
+# touchdesign<sup>®</sup>
 
 **AI-driven digital platforms** — from Rendsburg, Germany.
 
